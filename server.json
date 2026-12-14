@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "cd.bot.novalabs/solana-token-risk-auditor",
+  "description": "18-signal Solana SPL, Pump.fun & Token-2022 rug-pull, whale & DEX liquidity risk auditor MCP.",
+  "title": "NovaLabs Solana, Pump.fun & Token-2022 Rug-Risk Auditor MCP",
+  "repository": {
+    "url": "https://github.com/shahnazsantamariaeboc-del/solana-token-risk-mcp",
+    "source": "github",
+    "id": "1495336474"
+  },
+  "version": "1.1.0",
+  "websiteUrl": "https://novalabs.bot.cd/tools/solana-token-risk",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://novalabs.bot.cd/mcp/solana"
+    }
+  ]
+}
