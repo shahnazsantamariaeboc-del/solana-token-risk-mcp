@@ -1,0 +1,30 @@
+{
+  "name": "solana-token-risk-mcp",
+  "version": "2.0.0",
+  "description": "Zero-dependency 18-signal Solana SPL, Pump.fun & Token-2022 rug-pull, dangerous extension (PermanentDelegate, TransferHook, 100% TransferFee), AMM-excluded whale & DexScreener liquidity auditor (CLI + Node.js + Remote MCP).",
+  "main": "index.js",
+  "bin": {
+    "solana-rug-audit": "./cli.js"
+  },
+  "scripts": {
+    "test": "node cli.js 2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo"
+  },
+  "keywords": [
+    "solana",
+    "token-2022",
+    "spl-token",
+    "pumpfun",
+    "rug-pull",
+    "dexscreener",
+    "mcp",
+    "x402",
+    "apify",
+    "defi-security"
+  ],
+  "author": "NovaLabs (https://novalabs.bot.cd)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shahnazsantamariaeboc-del/solana-token-risk-mcp.git"
+  }
+}
